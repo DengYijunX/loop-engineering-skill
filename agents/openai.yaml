@@ -1,0 +1,4 @@
+interface:
+  display_name: "Loop Engineering"
+  short_description: "Run measurable, auditable engineering improvement loops"
+  default_prompt: "Use $loop-engineering to design or audit an evidence-driven improvement loop for this task."
